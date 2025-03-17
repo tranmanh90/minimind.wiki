@@ -2,8 +2,6 @@
 
 LLM, tức là mô hình ngôn ngữ lớn (Large Language Model), về bản chất là một 'cao thủ đuổi hình bắt chữ token', nó liên tục dự đoán từ token tiếp theo. Cách thức suy luận và sinh văn bản này được gọi là mô hình tự hồi quy (autoregressive model), bởi vì đầu ra của mô hình sẽ trở thành đầu vào của vòng tiếp theo, tạo thành một vòng lặp.
 
-
-
 ![image](https://github.com/user-attachments/assets/170de611-92e7-47ef-879d-7a5ab1c68893)
 
 Sơ đồ này minh họa cách một mô hình ngôn ngữ lớn (Large Language Model) hoạt động để dự đoán từng token (từ hoặc ký tự) trong một câu. Cụ thể, nó cho thấy quá trình mô hình dự đoán từng từ một dựa trên các từ đã có trước đó.
