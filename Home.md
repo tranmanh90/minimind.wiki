@@ -54,3 +54,4 @@ Vậy thì, nó học như thế nào? Trong cơ chế tự chú ý (self-attent
 Giống như đeo một chiếc kính 'chỉ nhìn quá khứ': Hình ảnh này so sánh việc mô hình chỉ tập trung vào các token trước đó giống như việc đeo một chiếc kính chỉ cho phép nhìn về quá khứ, không thể nhìn thấy tương lai.
 
 
+**Link gốc:** https://github.com/jingyaogong/minimind/wiki
