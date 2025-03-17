@@ -1,4 +1,4 @@
-Chỉ cần hiểu rõ hai yếu tố cốt lõi (đầu vào/đầu ra và hàm mất mát), bạn có thể tự tin và hào hứng bắt đầu hành trình xây dựng và huấn luyện các mô hình machine learning.
+**Chỉ cần hiểu rõ hai yếu tố cốt lõi (đầu vào/đầu ra và hàm mất mát), bạn có thể tự tin và hào hứng bắt đầu hành trình xây dựng và huấn luyện các mô hình machine learning.**
 
 LLM, tức là mô hình ngôn ngữ lớn (Large Language Model), về bản chất là một 'cao thủ đuổi hình bắt chữ token', nó liên tục dự đoán từ token tiếp theo. Cách thức suy luận và sinh văn bản này được gọi là mô hình tự hồi quy (autoregressive model), bởi vì đầu ra của mô hình sẽ trở thành đầu vào của vòng tiếp theo, tạo thành một vòng lặp.
 
