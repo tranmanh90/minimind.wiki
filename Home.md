@@ -45,8 +45,11 @@ Sơ đồ này minh họa việc so sánh giữa đầu ra của mô hình và n
 Vậy thì, nó học như thế nào? Trong cơ chế tự chú ý (self-attention), bằng cách thêm mặt nạ (mask) vào qk, sau khi áp dụng softmax, giá trị âm vô cực được chuyển thành 0, che giấu các nội dung sau ký tự thứ n. Như vậy, ký tự thứ n+1 ở đầu ra chỉ có thể tập trung vào n ký tự đầu tiên, giống như đeo một chiếc kính 'chỉ nhìn quá khứ'.
 
 **Cơ chế tự chú ý - Self-Attention:** Là một cơ chế quan trọng trong các mô hình Transformer, giúp mô hình tập trung vào các phần quan trọng của dữ liệu đầu vào khi xử lý từng token.
+
 **Thêm mặt nạ vào qk:** Trong quá trình tính toán self-attention, q (query) và k (key) được sử dụng để tính toán mức độ liên quan giữa các token. Mặt nạ (mask) được thêm vào để đảm bảo rằng mô hình chỉ tập trung vào các token trước đó, không "nhìn" được các token trong tương lai.
+
 **Sau khi áp dụng softmax, giá trị âm vô cực được chuyển thành 0:** Khi áp dụng mặt nạ, các giá trị tương ứng với các token trong tương lai được đặt thành âm vô cực. Sau khi áp dụng hàm softmax, các giá trị này trở thành 0, có nghĩa là chúng không ảnh hưởng đến kết quả dự đoán.
+
 **Che giấu các nội dung sau ký tự thứ n:** Điều này đảm bảo rằng khi dự đoán token thứ n+1, mô hình chỉ có thể "nhìn thấy" và sử dụng thông tin từ n token đầu tiên.
 Giống như đeo một chiếc kính 'chỉ nhìn quá khứ': Hình ảnh này so sánh việc mô hình chỉ tập trung vào các token trước đó giống như việc đeo một chiếc kính chỉ cho phép nhìn về quá khứ, không thể nhìn thấy tương lai.
 
